@@ -1,0 +1,45 @@
+# Build outputs
+build/
+out/
+target/
+bin/
+.gradle/
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Forge / Minecraft dev
+run/
+runs/
+logs/
+crash-reports/
+.fabric/
+
+# Temporary
+*.swp
+*.swo
+*~
+.tmp/
+*.bak
+
+# Mod-specific
+src/generated/

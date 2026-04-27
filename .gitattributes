@@ -1,0 +1,27 @@
+# Ensure consistent line endings
+* text=auto eol=lf
+
+# Java
+*.java text eol=lf
+*.gradle text eol=lf
+*.properties text eol=lf
+
+# Lua
+*.lua text eol=lf
+
+# Documentation
+*.md text eol=lf
+*.txt text eol=lf
+
+# JSON
+*.json text eol=lf
+
+# Binary files
+*.png binary
+*.jar binary
+*.bbmodel binary
+*.zip binary
+
+# Windows-specific
+*.bat text eol=crlf
+*.cmd text eol=crlf

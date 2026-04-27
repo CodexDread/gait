@@ -31,10 +31,3 @@ None. This is the root.
 5. **Out of scope (v1, possibly later).** Stamina system beyond hunger. Armor auto-fit. Custom item textures. NPC/mob retextures. Cutscene authoring tools (we provide hooks; we don't ship a cutscene system). Multi-version support — 1.20.1 only for now.
 
 6. **Audience.** Modpack players (must work invisibly), modpack authors (must be configurable), avatar authors (must have a clear contract), GAIT contributors (must be navigable).
-
-7. **Relationship to surrounding modpack.** GAIT is a self-contained mod, but several sister mods are planned for the same modpack (dialogue system, cutscenes, story progression). GAIT exposes integration hooks for those sister mods; it does not depend on them.
-
-## Open questions
-
-- Final modpack name? GAIT itself is named, but the modpack umbrella isn't.
-- Public release of GAIT independent of the modpack — or always bundled?
